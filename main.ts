@@ -12,6 +12,18 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// The Lantern Keeper's Cottage — a cosy point-and-click adventure.
+// You are the keeper of the last lantern on a foggy headland, and the
+// lighthouse flame has gone out on the night the tide turns. Poke
+// around the cottage, gather oil, matches and a brass key, then coax
+// the lamp back to life before dawn. A quiet, hand-drawn-feeling game
+// built for this entry: one cottage, a handful of warm little puzzles,
+// and a lantern that remembers every kindness you show it.
+// main.ts hands in game/ (the playable game) and screenshots/ (the
+// cover and three more stills) and writes dossier.json for this entry.
+// Dossier caps: at most 4 screenshots, each under 256 KiB, and the
+// game folder under 48 MiB in 993 files or fewer.
+
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
